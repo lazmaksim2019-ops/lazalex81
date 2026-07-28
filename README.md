@@ -53,6 +53,11 @@
 - **Стек:** Python, FastAPI, PostgreSQL, pgvector, Gemini API
 - **Статус:** ![CI](https://github.com/lazmaksim2019-ops/AI-Habit-Mentor/actions/workflows/ci.yml/badge.svg) ![Coverage](https://codecov.io/gh/lazmaksim2019-ops/AI-Habit-Mentor/branch/master/graph/badge.svg) [🚀 Live Demo](https://ai-habit-mentor.onrender.com/)
 
+### 📡 [Wildberries AI ORM Pipeline](https://github.com/lazmaksim2019-ops/wildberries-ai-orm-pipeline)
+Автоматизированный ORM-пайплайн: мониторинг RSS → LLM-анализ тональности → Google Sheets + Telegram-алерты. Мультиисточниковый парсинг (RIA, Kommersant, VC.ru), AI-оценка критичности, production-ready деплой.
+- **Стек:** n8n, KodikRouter (Gemma 4), Google Sheets API, Telegram Bot, Docker
+- **Статус:** ![CI](https://github.com/lazmaksim2019-ops/wildberries-ai-orm-pipeline/actions/workflows/ci.yml/badge.svg)
+
 ## 📊 Статистика
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=lazmaksim2019-ops&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
