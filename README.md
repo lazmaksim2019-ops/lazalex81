@@ -16,7 +16,7 @@
 
 🔭 **Сейчас работаю над:** AI-хабом для селлеров маркетплейсов (React 19, FastAPI, Gemini API)
 🌱 **Изучаю:** Глубокую оптимизацию LLM-пайплайнов и векторные БД (pgvector)
-💬 **Связаться:** [Telegram](https://t.me/lazalex81) | [Email](mailto:lazalex81@gmail.com)
+💬 **Связаться:** [Telegram](https://t.me/lazalex81) | [Email](mailto:lazmaksim2019@gmail.com)
 
 ## 🛠️ Технологический стек
 <p align="left">
@@ -41,7 +41,7 @@
 ### 💼 [B2B Platform Landing](https://github.com/lazmaksim2019-ops/b2b-platform-kod-landing)
 Высококонверсионный лендинг с Lighthouse 100/100, адаптивной тёмной темой и интерактивным калькулятором ROI.
 - **Стек:** Next.js 16, TypeScript 5, Tailwind CSS v4, Framer Motion 12
-- **Статус:** ![CI](https://github.com/lazmaksim2019-ops/b2b-platform-kod-landing/actions/workflows/ci.yml/badge.svg) ![Coverage](https://codecov.io/gh/lazmaksim2019-ops/b2b-platform-kod-landing/branch/master/graph/badge.svg) [🚀 Live Demo](https://platforma-kod.vercel.app/)
+- **Статус:** ![CI](https://github.com/lazmaksim2019-ops/b2b-platform-kod-landing/actions/workflows/ci.yml/badge.svg) ![Coverage](https://codecov.io/gh/lazmaksim2019-ops/b2b-platform-kod-landing/branch/master/graph/badge.svg) [🚀 Live Demo](https://b2b-platform-kod-landing.onrender.com/)
 
 ### ⚙️ [Marketplace ETL Pipeline](https://github.com/lazmaksim2019-ops/marketplace-etl-pipeline)
 Промышленный пайплайн асинхронного парсинга и обогащения данных маркетплейсов.
@@ -58,15 +58,9 @@
 - **Стек:** n8n, KodikRouter (Gemma 4), Google Sheets API, Telegram Bot, Docker
 - **Статус:** ![CI](https://github.com/lazmaksim2019-ops/wildberries-ai-orm-pipeline/actions/workflows/ci.yml/badge.svg)
 
-## 📊 Статистика
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=lazmaksim2019-ops&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lazmaksim2019-ops&theme=radical&hide_border=true" alt="GitHub Streak" />
-</p>
-
 ## 📫 Контакты
 - **Telegram:** [@lazalex81](https://t.me/lazalex81)
-- **Email:** [lazalex81@gmail.com](mailto:lazalex81@gmail.com)
+- **Email:** [lazmaksim2019@gmail.com](mailto:lazmaksim2019@gmail.com)
 
 ---
 > *«AI не заменит разработчика. Но разработчик, использующий AI, заменит того, кто им не пользуется.»*
